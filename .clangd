@@ -1,0 +1,5 @@
+CompileFlags:
+  Remove: [-fno-plt, -mno-outline-atomics]
+ Diagnostics:
+  UnusedIncludes: None
+  Suppress: [the_code_from_the_message]

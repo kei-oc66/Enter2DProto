@@ -1,0 +1,42 @@
+# Unreal generated folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Generated map data
+*_BuiltData.uasset
+
+# Temporary files
+*.log
+*.tmp
+
+# direnv
+.direnv/
+
+# C++ tooling
+.cache/
+compile_commands.json
+
+# Operating system
+.DS_Store
+_Docs
+Thumbs.db
+Desktop.ini
+
+# Emacs trash
+*~
+\#*\#
+
+# Direnv
+.envrc

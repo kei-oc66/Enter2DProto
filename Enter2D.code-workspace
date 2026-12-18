@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "Enter2D",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/home/aki/UnrealEngine"
+		}
+	],
+	"settings": {
+		"js/ts.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/home/aki/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/home/aki/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64",
+			"DOTNET_HOST_PATH": "/home/aki/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "Enter2D Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Test",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Test",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Test",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Shipping",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Shipping",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"Linux",
+					"Shipping",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Test",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Test",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Test",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Shipping",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Shipping",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2D LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2D LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2D",
+					"LinuxArm64",
+					"Shipping",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2DEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"Debug",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2DEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"DebugGame",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Enter2DEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			},
+			{
+				"label": "Enter2DEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Enter2DEditor",
+					"Linux",
+					"Development",
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/aki/UnrealEngine"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch Enter2D (Debug)",
+				"request": "launch",
+				"program": "/home/aki/Documents/Unreal Projects/Enter2D/Binaries/Linux/Enter2D-Linux-Debug",
+				"preLaunchTask": "Enter2D Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2D (DebugGame)",
+				"request": "launch",
+				"program": "/home/aki/Documents/Unreal Projects/Enter2D/Binaries/Linux/Enter2D-Linux-DebugGame",
+				"preLaunchTask": "Enter2D Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2D (Development)",
+				"request": "launch",
+				"program": "/home/aki/Documents/Unreal Projects/Enter2D/Binaries/Linux/Enter2D",
+				"preLaunchTask": "Enter2D Linux Development Build",
+				"args": [
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2D (Test)",
+				"request": "launch",
+				"program": "/home/aki/Documents/Unreal Projects/Enter2D/Binaries/Linux/Enter2D-Linux-Test",
+				"preLaunchTask": "Enter2D Linux Test Build",
+				"args": [
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2D (Shipping)",
+				"request": "launch",
+				"program": "/home/aki/Documents/Unreal Projects/Enter2D/Binaries/Linux/Enter2D-Linux-Shipping",
+				"preLaunchTask": "Enter2D Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2DEditor (Debug)",
+				"request": "launch",
+				"program": "/home/aki/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "Enter2DEditor Linux Debug Build",
+				"args": [
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject"
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2DEditor (DebugGame)",
+				"request": "launch",
+				"program": "/home/aki/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "Enter2DEditor Linux DebugGame Build",
+				"args": [
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject"
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Enter2DEditor (Development)",
+				"request": "launch",
+				"program": "/home/aki/UnrealEngine/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "Enter2DEditor Linux Development Build",
+				"args": [
+					"/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject"
+				],
+				"cwd": "/home/aki/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/aki/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/home/aki/UnrealEngine/Engine/Build/BatchFiles/RunUBT.sh",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/aki/Documents/Unreal Projects/Enter2D/Enter2D.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/home/aki/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/home/aki/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64",
+					"DOTNET_HOST_PATH": "/home/aki/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/home/aki/UnrealEngine"
+			}
+		]
+	}
+}
