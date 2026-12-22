@@ -345,6 +345,9 @@ void AEnter2DCharacter::ExitPaintingMode() {
 		return;
 	}
 
+	// Undo potion multipliers before the original movement values are restored
+	ClearPotionEffects();
+
 	DimensionMode = EDimensionMode::ThreeD;
 
 	UCharacterMovementComponent* MoveComp = GetCharacterMovement();
